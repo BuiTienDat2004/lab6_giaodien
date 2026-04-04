@@ -1,0 +1,7 @@
+{
+  "name": "Voyager - The Digital Concierge",
+  "description": "A premium travel booking application with an editorial design aesthetic, featuring flight, hotel, and tour discovery.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
